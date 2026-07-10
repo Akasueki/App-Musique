@@ -1,0 +1,22 @@
+@font-face {
+    font-family: "LeagueGothic";
+    src: url(font/LeagueGothic-Regular-VariableFont_wdth.ttf);
+    font-weight: normal;
+    font-style: normal;
+} 
+
+:root{
+
+    --font: "LeagueGothic", Arial, Helvetica, sans-serif;
+
+    --couleur-principale: #1D1A1A;
+    --couleur-secondaire: #333333;
+    --couleur-accent: #FF2121;
+    --couleur-font: #FFFFFF;
+    --couleur-hover: #9937BF;
+
+    --title: 48px;
+    --sub-title: 25px;
+    --texte: 16px;
+
+}
